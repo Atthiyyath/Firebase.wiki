@@ -30,6 +30,8 @@ Table of Content
     5.1. Firebase
     Other Notes
 
+***
+
 1. Introduction
 
 Incremental Game adalah sebuah game dimana player mendapatkan Gold secara otomatis atau melakukan tap-tap pada koin. Game ini akan mengimplementasikan konsep Singleton dalam Object Oriented Programming (OOP).
@@ -47,6 +49,8 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
     Achievement
     Local save game
     Cloud save game
+
+***
 
 2. Technical Overview
 2.1. Target System Requirements
@@ -69,6 +73,9 @@ Code script 	.cs 	Game script
 2.5.1. Technical Specification
 Platform: 	Android Mobile
 Programming language: 	C#
+
+***
+
 3. Technical Feature
 3.1. Unlock Resource
 
@@ -147,12 +154,20 @@ File save game akan disimpan di cloud storage Amazon S3 Bucket
 3.7.3. Selected Implementation
 
 File save game akan disimpan di Storage Firebase, karena lebih mudah implementasinya serta Firebase sudah didesain untuk digunakan oleh aplikasi mobile.
+
+***
+
 4. Technical Design
 4.1. Class Diagram
 4.2. Activity Diagram
+
+***
+
 5. Administrative Data
 5.1. Firebase
 Email 	Send message to cloudenum for information.
-6. Other Notes
 
+***
+
+6. Other Notes
 Dokumen TDD ini digunakan untuk menyelesaikan tugas DiLo Game Academy.
