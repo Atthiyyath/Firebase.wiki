@@ -2,7 +2,13 @@
 
 ***
 ## Incremental Game
-Table of Content
+### Table of Content
+Content Version History
+Time 	Ver 	Author 	Changes
+19-06-2021 	0.0 	cloudenum 	Initial document
+21-06-2021 	0.1 	cloudenum 	Add class diagram and activity diagram.
+21-06-2021 	0.1.1 	cloudenum 	Fix some formats
+21-06-2021 	0.1.2 	cloudenum 	Change activity diagram
 
 Template Version history
 Content version history
@@ -32,7 +38,7 @@ Table of Content
 
 ***
 
-1. Introduction
+## 1. Introduction
 
 Incremental Game adalah sebuah game dimana player mendapatkan Gold secara otomatis atau melakukan tap-tap pada koin. Game ini akan mengimplementasikan konsep Singleton dalam Object Oriented Programming (OOP).
 1.1. Purpose & Objective
@@ -52,7 +58,7 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 
 ***
 
-2. Technical Overview
+## 2. Technical Overview
 2.1. Target System Requirements
 
 Platform/OS: Android 4.1 API Level 16
@@ -76,7 +82,7 @@ Programming language: 	C#
 
 ***
 
-3. Technical Feature
+## 3. Technical Feature
 3.1. Unlock Resource
 
 Resource dalam game ini ada 4 macam yaitu:
@@ -157,17 +163,17 @@ File save game akan disimpan di Storage Firebase, karena lebih mudah implementas
 
 ***
 
-4. Technical Design
+## 4. Technical Design
 4.1. Class Diagram
 4.2. Activity Diagram
 
 ***
 
-5. Administrative Data
+## 5. Administrative Data
 5.1. Firebase
 Email 	Send message to cloudenum for information.
 
 ***
 
-6. Other Notes
+## 6. Other Notes
 Dokumen TDD ini digunakan untuk menyelesaikan tugas DiLo Game Academy.
