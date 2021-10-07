@@ -38,7 +38,7 @@ Other Notes
 ## 1. Introduction
 Incremental Game adalah sebuah game dimana player mendapatkan Gold secara otomatis atau melakukan tap-tap pada koin.
 ### 1.1. Purpose & Objective
-Incremental Game ditargetkan untuk pemain casual yang tidak ingin bermain terlalu sering melainkan hanya untuk menghabiskan waktu. Kategori permainan ini adalah Game Idle dimana pemain tidak perlu melakukan apapun untuk bermain. Permainan ini bertujuan untuk meng-upgrade setiap resource yang ada untuk meningkatkan level-nya dan mendapatkan gold lebih banyak dari resource tersebut dengan jumlah yang sesuai level dari resource-nya.
+Incremental game ditujukan untuk pemain kasual yang tidak membutuhkan waktu banyak untuk berpikir. Target dari game ini adalah mengumpulkan gold agar bisa menaikan level sehingga bisa mengupgrade dan mengunlock resource.
 ### 1.2. Project Scope
 Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 
@@ -55,13 +55,12 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 ## 2. Technical Overview
 ### 2.1. Target System Requirements
 Platform/OS: Android 4.1 API Level 16
-RAM: 512MB
+RAM: 1 GB
 ### 2.2. Tools Used
 | User | Tools | Use |
 | --- | --- | --- |
 | Programmer | Java SDK | jdk_v1.8.0_291 |
-| Programmer | Unity 	 | Android API Level 16 |
-| Programmer | Firebase  | Firebase Unity SDK|
+| Programmer | Unity 	 | 2018.3.3f1 |
 
 ### 2.3. Engines & Middleware
 Game ini akan dibuat dengan menggunakan Unity2D game engine. UI dalam game pun akan menggunakan fitur Canvas UI dari Unity untuk mempermudah pengerjaan. Untuk fitur save cloud akan menggunakan Firebase yang diakses dengan library dari Firebase Unity SDK.
